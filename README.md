@@ -36,8 +36,8 @@ I'm a Computer Science student with a strong interest in **Computer Science, Inf
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Custos AI** | An AI-powered personal assistant designed to make everyday digital tasks and interactions easier. | Next.js, TypeScript, AI |
-| **AI Background Remover** | An AI-powered image editing tool for removing image backgrounds and creating clean visual results. | Next.js, React, TypeScript |
+| **Zaplo AI** | An AI-powered personal assistant designed to make everyday digital tasks and interactions easier. | Next.js, TypeScript, AI |
+| **EraseBG** | An AI-powered image editing tool for removing image backgrounds and creating clean visual results. | Next.js, React, TypeScript |
 | **Personal Portfolio** | A personal website showcasing my projects, technical interests, and development journey. | Next.js, React, TypeScript |
 | **Convertify Pro** | A browser-based file conversion platform designed for convenient document and file processing. | Next.js, TypeScript, Tailwind CSS |
 
